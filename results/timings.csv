@@ -1,0 +1,4 @@
+Image,Threads,Iterations,Sequential,Parallel,Speedup
+small,2,20,0.0323,0.0134,2.41046
+medium,2,20,0.12815,0.05145,2.49077
+large,2,20,0.21255,0.0763,2.78571
